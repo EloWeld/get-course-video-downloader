@@ -1,0 +1,4 @@
+# This can be a comment, and empty lines too
+
+title;https://your-get-course-video-url
+title2;https://player-ua.gceuproxy.com/api/playlist/media/xxxxxxxxxxccexxxxxxxxxxxxxxxxxxx/xxxxxxxxxxccexxxxxxxxxxxxxxxxxxx/360?consumer=vod&sid=&user-cdn=cloudflare&version=40%3A2%3A1%3A1%3Acloudflare&user-id=<user_id_already_here>&jwt=<jwt_token_in_this_url>
